@@ -1,0 +1,154 @@
+✓ X_train      (1260, 20, 12)  (expected (1260, 20, 12))
+✓ X_validation (270, 20, 12)  (expected (270, 20, 12))
+✓ X_test       (270, 20, 12)  (expected (270, 20, 12))
+✓ Flight-level split: 40 flights, each in exactly one split
+✓ class_id ↔ label mapping matches 0..4 class order
+✓ No NaN / inf in the 240 feature columns
+✓ StandardScaler fitted on training split only (25,200 time-steps × 12 features)
+split        train  validation  test   all
+label                                     
+STRAIGHT       252          54    54   360
+TURN_ENTRY     252          54    54   360
+STEADY_TURN    252          54    54   360
+TURN_EXIT      252          54    54   360
+S_TURN         252          54    54   360
+TOTAL         1260         270   270  1800 
+
+Training Current-state MLP  [12 → 32 → 5 · 581 params]
+/root/lab9/run/quad_lab_core.py:324: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  ytr = torch.from_numpy(data.y["train"]).to(device)
+  [mlp ] epoch  1  train 1.6264  val 1.6263  val_acc 0.167  best@1  44 ms
+  [mlp ] epoch  2  train 1.6167  val 1.6229  val_acc 0.170  best@2  28 ms
+  [mlp ] epoch  3  train 1.6095  val 1.6190  val_acc 0.170  best@3  27 ms
+  [mlp ] epoch  4  train 1.6030  val 1.6154  val_acc 0.185  best@4  25 ms
+  [mlp ] epoch  5  train 1.5968  val 1.6124  val_acc 0.185  best@5  22 ms
+  [mlp ] epoch  6  train 1.5904  val 1.6076  val_acc 0.193  best@6  18 ms
+  [mlp ] epoch  7  train 1.5839  val 1.6028  val_acc 0.196  best@7  21 ms
+  [mlp ] epoch  8  train 1.5760  val 1.5972  val_acc 0.207  best@8  18 ms
+  [mlp ] epoch  9  train 1.5670  val 1.5903  val_acc 0.226  best@9  19 ms
+  [mlp ] epoch 10  train 1.5567  val 1.5820  val_acc 0.241  best@10  18 ms
+  [mlp ] epoch 11  train 1.5448  val 1.5724  val_acc 0.259  best@11  18 ms
+  [mlp ] epoch 12  train 1.5312  val 1.5606  val_acc 0.285  best@12  17 ms
+  [mlp ] epoch 13  train 1.5166  val 1.5477  val_acc 0.311  best@13  18 ms
+  [mlp ] epoch 14  train 1.5012  val 1.5335  val_acc 0.311  best@14  17 ms
+  [mlp ] epoch 15  train 1.4839  val 1.5172  val_acc 0.322  best@15  18 ms
+  [mlp ] epoch 16  train 1.4668  val 1.5006  val_acc 0.352  best@16  19 ms
+  [mlp ] epoch 17  train 1.4496  val 1.4849  val_acc 0.363  best@17  18 ms
+  [mlp ] epoch 18  train 1.4318  val 1.4692  val_acc 0.367  best@18  18 ms
+  [mlp ] epoch 19  train 1.4145  val 1.4541  val_acc 0.378  best@19  19 ms
+  [mlp ] epoch 20  train 1.3966  val 1.4374  val_acc 0.367  best@20  20 ms
+  [mlp ] epoch 21  train 1.3798  val 1.4209  val_acc 0.367  best@21  21 ms
+  [mlp ] epoch 22  train 1.3642  val 1.4052  val_acc 0.370  best@22  18 ms
+  [mlp ] epoch 23  train 1.3474  val 1.3917  val_acc 0.381  best@23  16 ms
+  [mlp ] epoch 24  train 1.3321  val 1.3771  val_acc 0.367  best@24  16 ms
+  [mlp ] epoch 25  train 1.3179  val 1.3635  val_acc 0.381  best@25  16 ms
+  [mlp ] epoch 26  train 1.3027  val 1.3513  val_acc 0.374  best@26  16 ms
+  [mlp ] epoch 27  train 1.2894  val 1.3378  val_acc 0.389  best@27  17 ms
+  [mlp ] epoch 28  train 1.2780  val 1.3285  val_acc 0.393  best@28  18 ms
+  [mlp ] epoch 29  train 1.2655  val 1.3182  val_acc 0.381  best@29  16 ms
+  [mlp ] epoch 30  train 1.2548  val 1.3079  val_acc 0.389  best@30  18 ms
+  → 0.60 s training (30 epochs, 20 ms/epoch)
+  → TEST acc 0.4000 [0.344–0.459]  macro-F1 0.3839 [0.336–0.432]  macro-P 0.3737  macro-R 0.4000
+             precision  recall     f1  support
+STRAIGHT         0.818   1.000  0.900       54
+TURN_ENTRY       0.228   0.241  0.234       54
+STEADY_TURN      0.273   0.222  0.245       54
+TURN_EXIT        0.322   0.352  0.336       54
+S_TURN           0.227   0.185  0.204       54
+[[54  0  0  0  0]
+ [ 5 13 12 12 12]
+ [ 1 17 12 13 11]
+ [ 4 12  8 19 11]
+ [ 2 15 12 15 10]]
+
+Training Flattened-sequence MLP  [240 → 64 → 5 · 15,749 params]
+  [flat] epoch  1  train 1.5363  val 1.4276  val_acc 0.448  best@1  76 ms
+  [flat] epoch  2  train 1.2320  val 1.1430  val_acc 0.681  best@2  42 ms
+  [flat] epoch  3  train 0.9315  val 0.8813  val_acc 0.841  best@3  21 ms
+  [flat] epoch  4  train 0.6800  val 0.6729  val_acc 0.893  best@4  21 ms
+  [flat] epoch  5  train 0.4953  val 0.5256  val_acc 0.941  best@5  21 ms
+  [flat] epoch  6  train 0.3673  val 0.4155  val_acc 0.974  best@6  21 ms
+  [flat] epoch  7  train 0.2788  val 0.3409  val_acc 0.970  best@7  21 ms
+  [flat] epoch  8  train 0.2153  val 0.2807  val_acc 0.967  best@8  21 ms
+  [flat] epoch  9  train 0.1724  val 0.2428  val_acc 0.959  best@9  21 ms
+  [flat] epoch 10  train 0.1387  val 0.2139  val_acc 0.959  best@10  21 ms
+  [flat] epoch 11  train 0.1144  val 0.1904  val_acc 0.970  best@11  21 ms
+  [flat] epoch 12  train 0.0970  val 0.1712  val_acc 0.970  best@12  20 ms
+  [flat] epoch 13  train 0.0819  val 0.1560  val_acc 0.970  best@13  21 ms
+  [flat] epoch 14  train 0.0700  val 0.1441  val_acc 0.970  best@14  21 ms
+  [flat] epoch 15  train 0.0611  val 0.1368  val_acc 0.970  best@15  22 ms
+  [flat] epoch 16  train 0.0546  val 0.1324  val_acc 0.970  best@16  20 ms
+  [flat] epoch 17  train 0.0479  val 0.1238  val_acc 0.970  best@17  23 ms
+  [flat] epoch 18  train 0.0424  val 0.1189  val_acc 0.970  best@18  21 ms
+  [flat] epoch 19  train 0.0380  val 0.1142  val_acc 0.970  best@19  21 ms
+  [flat] epoch 20  train 0.0351  val 0.1098  val_acc 0.974  best@20  20 ms
+  [flat] epoch 21  train 0.0311  val 0.1091  val_acc 0.970  best@21  21 ms
+  [flat] epoch 22  train 0.0280  val 0.1031  val_acc 0.970  best@22  21 ms
+  [flat] epoch 23  train 0.0252  val 0.1018  val_acc 0.970  best@23  19 ms
+  [flat] epoch 24  train 0.0231  val 0.0998  val_acc 0.974  best@24  21 ms
+  [flat] epoch 25  train 0.0217  val 0.0998  val_acc 0.970  best@25  20 ms
+  [flat] epoch 26  train 0.0196  val 0.0954  val_acc 0.974  best@26  21 ms
+  [flat] epoch 27  train 0.0183  val 0.0949  val_acc 0.967  best@27  23 ms
+  [flat] epoch 28  train 0.0171  val 0.0943  val_acc 0.970  best@28  22 ms
+  [flat] epoch 29  train 0.0156  val 0.0912  val_acc 0.974  best@29  22 ms
+  [flat] epoch 30  train 0.0145  val 0.0914  val_acc 0.970  best@29  21 ms
+  → 0.72 s training (30 epochs, 24 ms/epoch)
+  → TEST acc 0.9778 [0.959–0.993]  macro-F1 0.9778 [0.958–0.993]  macro-P 0.9783  macro-R 0.9778
+             precision  recall     f1  support
+STRAIGHT         0.964   1.000  0.982       54
+TURN_ENTRY       1.000   0.963  0.981       54
+STEADY_TURN      0.946   0.981  0.964       54
+TURN_EXIT        0.981   0.944  0.962       54
+S_TURN           1.000   1.000  1.000       54
+[[54  0  0  0  0]
+ [ 2 52  0  0  0]
+ [ 0  0 53  1  0]
+ [ 0  0  3 51  0]
+ [ 0  0  0  0 54]]
+
+Training LSTM network  [LSTM 12→32 → 5 · 6,053 params]
+  [lstm] epoch  1  train 1.6161  val 1.6112  val_acc 0.178  best@1  159 ms
+  [lstm] epoch  2  train 1.6050  val 1.6047  val_acc 0.178  best@2  40 ms
+  [lstm] epoch  3  train 1.5915  val 1.5904  val_acc 0.185  best@3  41 ms
+  [lstm] epoch  4  train 1.5578  val 1.5445  val_acc 0.293  best@4  40 ms
+  [lstm] epoch  5  train 1.4601  val 1.4174  val_acc 0.441  best@5  41 ms
+  [lstm] epoch  6  train 1.2807  val 1.2070  val_acc 0.485  best@6  40 ms
+  [lstm] epoch  7  train 1.0584  val 0.9960  val_acc 0.548  best@7  41 ms
+  [lstm] epoch  8  train 0.8592  val 0.8173  val_acc 0.670  best@8  39 ms
+  [lstm] epoch  9  train 0.7001  val 0.6690  val_acc 0.759  best@9  40 ms
+  [lstm] epoch 10  train 0.5731  val 0.5398  val_acc 0.793  best@10  40 ms
+  [lstm] epoch 11  train 0.4770  val 0.4572  val_acc 0.811  best@11  41 ms
+  [lstm] epoch 12  train 0.4168  val 0.3923  val_acc 0.815  best@12  41 ms
+  [lstm] epoch 13  train 0.3676  val 0.3813  val_acc 0.819  best@13  40 ms
+  [lstm] epoch 14  train 0.3431  val 0.3479  val_acc 0.844  best@14  42 ms
+  [lstm] epoch 15  train 0.3364  val 0.3337  val_acc 0.837  best@15  43 ms
+  [lstm] epoch 16  train 0.3102  val 0.3130  val_acc 0.859  best@16  45 ms
+  [lstm] epoch 17  train 0.2779  val 0.2966  val_acc 0.881  best@17  41 ms
+  [lstm] epoch 18  train 0.2585  val 0.2775  val_acc 0.881  best@18  42 ms
+  [lstm] epoch 19  train 0.2491  val 0.2711  val_acc 0.896  best@19  40 ms
+  [lstm] epoch 20  train 0.2281  val 0.2570  val_acc 0.907  best@20  41 ms
+  [lstm] epoch 21  train 0.2207  val 0.2734  val_acc 0.896  best@20  42 ms
+  [lstm] epoch 22  train 0.2032  val 0.2400  val_acc 0.926  best@22  40 ms
+  [lstm] epoch 23  train 0.2005  val 0.2238  val_acc 0.922  best@23  39 ms
+  [lstm] epoch 24  train 0.1866  val 0.2413  val_acc 0.907  best@23  39 ms
+  [lstm] epoch 25  train 0.1679  val 0.2373  val_acc 0.915  best@23  45 ms
+  [lstm] epoch 26  train 0.1540  val 0.2052  val_acc 0.941  best@26  52 ms
+  [lstm] epoch 27  train 0.1448  val 0.2079  val_acc 0.944  best@26  56 ms
+  [lstm] epoch 28  train 0.1276  val 0.1999  val_acc 0.933  best@28  57 ms
+  [lstm] epoch 29  train 0.1184  val 0.1843  val_acc 0.933  best@29  119 ms
+  [lstm] epoch 30  train 0.1153  val 0.1819  val_acc 0.944  best@30  59 ms
+  → 1.50 s training (30 epochs, 50 ms/epoch)
+  → TEST acc 0.9444 [0.915–0.970]  macro-F1 0.9444 [0.914–0.969]  macro-P 0.9453  macro-R 0.9444
+             precision  recall     f1  support
+STRAIGHT         0.982   1.000  0.991       54
+TURN_ENTRY       1.000   0.981  0.991       54
+STEADY_TURN      0.900   0.833  0.865       54
+TURN_EXIT        0.845   0.907  0.875       54
+S_TURN           1.000   1.000  1.000       54
+[[54  0  0  0  0]
+ [ 1 53  0  0  0]
+ [ 0  0 45  9  0]
+ [ 0  0  5 49  0]
+ [ 0  0  0  0 54]]
+
+Exported 24 figures + tables to /root/lab9/run/results
