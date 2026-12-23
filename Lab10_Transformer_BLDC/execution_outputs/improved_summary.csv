@@ -1,0 +1,7 @@
+model,kind,n_seeds,params,accuracy_mean,macro_precision_mean,macro_recall_mean,macro_f1_mean,best_epoch_mean,epochs_run_mean,train_time_s_mean,accuracy_sd,macro_f1_sd,per_seed_acc,test_errors
+LSTM,lstm,3,51395,0.8713,0.8749,0.8713,0.8701,56.6667,60.0,239.352,0.0419,0.0412,0.9065 / 0.8824 / 0.8250,101 / 127 / 189
+LSTM (lab spec) + new training,lstm_aug,3,51395,0.9602,0.9603,0.9602,0.9602,124.6667,145.0,42.2068,0.007,0.0071,0.9593 / 0.9537 / 0.9676,44 / 50 / 35
+LSTM+ (conv + BiLSTM),lstm_plus,3,193955,0.9895,0.9895,0.9895,0.9895,66.6667,91.6667,37.9443,0.0048,0.0048,0.9907 / 0.9843 / 0.9935,10 / 17 / 7
+Transformer,transformer,3,67587,0.9034,0.9039,0.9034,0.9034,28.6667,38.6667,1314.6972,0.0079,0.0077,0.9093 / 0.9065 / 0.8944,98 / 101 / 114
+Transformer (lab spec) + new training,transformer_aug,1,67587,0.9824,0.9825,0.9824,0.9823,114.0,139.0,101.0357,0.0,0.0,0.9824,19
+Transformer+ (conv stem),transformer_plus,3,120419,0.9812,0.9812,0.9812,0.9812,86.0,111.0,71.9235,0.0019,0.0019,0.9796 / 0.9806 / 0.9833,22 / 21 / 18

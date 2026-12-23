@@ -1,0 +1,11 @@
+model,seed,params,best_epoch,epochs_run,stop_reason,best_val_loss,train_time_s,accuracy,macro_precision,macro_recall,macro_f1
+LSTM (lab spec) + new training,17,51395,139,150,max epochs (150) reached,0.10022,43.72,0.95926,0.95938,0.95926,0.95927
+LSTM (lab spec) + new training,29,51395,123,148,early stop: no val-loss improvement for 25 epochs,0.13373,43.56,0.9537,0.95364,0.9537,0.95364
+LSTM (lab spec) + new training,41,51395,112,137,early stop: no val-loss improvement for 25 epochs,0.08913,39.34,0.96759,0.96795,0.96759,0.96768
+LSTM+ (conv + BiLSTM),17,193955,62,87,early stop: no val-loss improvement for 25 epochs,0.0495,35.26,0.99074,0.99075,0.99074,0.99073
+LSTM+ (conv + BiLSTM),29,193955,83,108,early stop: no val-loss improvement for 25 epochs,0.04969,45.69,0.98426,0.98425,0.98426,0.98425
+LSTM+ (conv + BiLSTM),41,193955,55,80,early stop: no val-loss improvement for 25 epochs,0.05146,32.88,0.99352,0.99353,0.99352,0.99351
+Transformer (lab spec) + new training,17,67587,114,139,early stop: no val-loss improvement for 25 epochs,0.05047,101.04,0.98241,0.98252,0.98241,0.98234
+Transformer+ (conv stem),17,120419,67,92,early stop: no val-loss improvement for 25 epochs,0.0575,62.69,0.97963,0.97963,0.97963,0.97959
+Transformer+ (conv stem),29,120419,93,118,early stop: no val-loss improvement for 25 epochs,0.0552,75.33,0.98056,0.98056,0.98056,0.98056
+Transformer+ (conv stem),41,120419,98,123,early stop: no val-loss improvement for 25 epochs,0.05891,77.75,0.98333,0.98334,0.98333,0.98331
