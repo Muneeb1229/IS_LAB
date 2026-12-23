@@ -1,0 +1,800 @@
+[
+  {
+    "axis": "baseline",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.33333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.1426200500034156,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "baseline",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.55555555555554,
+    "minimum_accuracy_pct": 93.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.22203482000653216,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "size",
+    "method": "PF",
+    "agents": 6,
+    "size": 12,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.61111111111113,
+    "minimum_accuracy_pct": 99.5,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.074010116667144,
+    "minimum_hub_visitors": 3
+  },
+  {
+    "axis": "size",
+    "method": "KF",
+    "agents": 6,
+    "size": 12,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.05555555555556,
+    "minimum_accuracy_pct": 98.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.20136183999966306,
+    "minimum_hub_visitors": 3
+  },
+  {
+    "axis": "size",
+    "method": "PF",
+    "agents": 6,
+    "size": 32,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.6111111111111,
+    "minimum_accuracy_pct": 99.5,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.2843308833316769,
+    "minimum_hub_visitors": 6
+  },
+  {
+    "axis": "size",
+    "method": "KF",
+    "agents": 6,
+    "size": 32,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 93.66666666666667,
+    "minimum_accuracy_pct": 83.16666666666667,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.24089875333061173,
+    "minimum_hub_visitors": 6
+  },
+  {
+    "axis": "size",
+    "method": "PF",
+    "agents": 6,
+    "size": 48,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 98.05555555555556,
+    "minimum_accuracy_pct": 95.0,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.2453773466666007,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "size",
+    "method": "KF",
+    "agents": 6,
+    "size": 48,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 78.6111111111111,
+    "minimum_accuracy_pct": 43.666666666666664,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.21279752666638765,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "size",
+    "method": "PF",
+    "agents": 6,
+    "size": 64,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.83333333333333,
+    "minimum_accuracy_pct": 99.66666666666667,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.556483893331612,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "size",
+    "method": "KF",
+    "agents": 6,
+    "size": 64,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.0,
+    "minimum_accuracy_pct": 98.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.23853396666557578,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "agents",
+    "method": "PF",
+    "agents": 2,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.0,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.5912385366680913,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "agents",
+    "method": "KF",
+    "agents": 2,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.0,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.21549472333276753,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "agents",
+    "method": "PF",
+    "agents": 12,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.58333333333333,
+    "minimum_accuracy_pct": 99.41666666666666,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 2.2965924266645743,
+    "minimum_hub_visitors": 2
+  },
+  {
+    "axis": "agents",
+    "method": "KF",
+    "agents": 12,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 79.6388888888889,
+    "minimum_accuracy_pct": 69.33333333333334,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.2995610033353084,
+    "minimum_hub_visitors": 2
+  },
+  {
+    "axis": "agents",
+    "method": "PF",
+    "agents": 24,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.93055555555556,
+    "minimum_accuracy_pct": 91.625,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 4.234211003339017,
+    "minimum_hub_visitors": 4
+  },
+  {
+    "axis": "agents",
+    "method": "KF",
+    "agents": 24,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 79.84722222222221,
+    "minimum_accuracy_pct": 72.41666666666666,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.38962909999857703,
+    "minimum_hub_visitors": 4
+  },
+  {
+    "axis": "agents",
+    "method": "PF",
+    "agents": 48,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 98.21527777777777,
+    "minimum_accuracy_pct": 95.45833333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 8.108213220000758,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "agents",
+    "method": "KF",
+    "agents": 48,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 83.06944444444444,
+    "minimum_accuracy_pct": 80.39583333333333,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.5967831233336559,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "agents",
+    "method": "PF",
+    "agents": 100,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 95.49333333333334,
+    "minimum_accuracy_pct": 92.67,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 19.38791954333472,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "agents",
+    "method": "KF",
+    "agents": 100,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 81.29666666666667,
+    "minimum_accuracy_pct": 72.21,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.5955840266656196,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.1,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 100.0,
+    "minimum_accuracy_pct": 100.0,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.0791721900026612,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.1,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 90.55555555555556,
+    "minimum_accuracy_pct": 74.66666666666667,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.1864390533266184,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.3,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 84.5,
+    "minimum_accuracy_pct": 75.5,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.1698490700003579,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.3,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 56.11111111111111,
+    "minimum_accuracy_pct": 44.83333333333333,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.21437750666261005,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.5,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 52.27777777777777,
+    "minimum_accuracy_pct": 47.0,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.1227776199969715,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.5,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 45.0,
+    "minimum_accuracy_pct": 31.833333333333336,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.18824825999899986,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.8,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 52.666666666666664,
+    "minimum_accuracy_pct": 43.333333333333336,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.072213836669107,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "sensor",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.8,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 33.388888888888886,
+    "minimum_accuracy_pct": 17.5,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.18516483333958908,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "motion",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.61111111111113,
+    "minimum_accuracy_pct": 99.5,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.1452870866655,
+    "minimum_hub_visitors": 2
+  },
+  {
+    "axis": "motion",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.44444444444446,
+    "minimum_accuracy_pct": 99.16666666666667,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.22858344333485547,
+    "minimum_hub_visitors": 2
+  },
+  {
+    "axis": "motion",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.2,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 95.83333333333333,
+    "minimum_accuracy_pct": 88.66666666666667,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.2226636799963824,
+    "minimum_hub_visitors": 4
+  },
+  {
+    "axis": "motion",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.2,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 91.6111111111111,
+    "minimum_accuracy_pct": 87.66666666666667,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.2177791800011164,
+    "minimum_hub_visitors": 4
+  },
+  {
+    "axis": "motion",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.3,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.0,
+    "minimum_accuracy_pct": 98.5,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.3238896366681274,
+    "minimum_hub_visitors": 6
+  },
+  {
+    "axis": "motion",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.3,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 80.0,
+    "minimum_accuracy_pct": 70.83333333333334,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.23051383333192157,
+    "minimum_hub_visitors": 6
+  },
+  {
+    "axis": "motion",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.5,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 95.22222222222223,
+    "minimum_accuracy_pct": 86.5,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 1.3732709333282855,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "motion",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.5,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 74.8888888888889,
+    "minimum_accuracy_pct": 40.833333333333336,
+    "all_seeds_pass_90": false,
+    "mean_filter_ms": 0.2319564699981432,
+    "minimum_hub_visitors": 5
+  },
+  {
+    "axis": "particles",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 500,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.55555555555556,
+    "minimum_accuracy_pct": 99.33333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.4762316933317834,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "particles",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 500,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.55555555555554,
+    "minimum_accuracy_pct": 93.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.16913326666705567,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "particles",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 20000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.33333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 9.84127708333252,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "particles",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 20000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.55555555555554,
+    "minimum_accuracy_pct": 93.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.36921435333321523,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "particles",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 100000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.33333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 58.98976609333469,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "particles",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 100000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.55555555555554,
+    "minimum_accuracy_pct": 93.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.5597408166621184,
+    "minimum_hub_visitors": 1
+  }
+]
