@@ -1,0 +1,87 @@
+========================================================================
+Linear Classification for Quadcopter Flight-Mode Recognition
+========================================================================
+Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, matplotlib 3.11.2
+Seeds: simulator=42, split=2024, model init/shuffle=7
+Measurement noise multiplier: 0.0
+
+[1] Generating flights ...
+  50 flights, durations 30.1-44.7 s, segments 5-7 per flight
+  18202 total samples, 15512 kept after excluding +/-0.5 s transitions
+  GENTLE TURN fraction (kept samples): 0.524
+  checks: finite=True, labels in {0,1}, both classes in every flight=True
+  schema: x, y, z, vx, vy, vz, phi, theta, psi, p, q, r, label, flight_id, time
+
+[2] Splitting by complete flight (stratified at flight level) ...
+  train (35 flights): [0, 1, 5, 9, 10, 12, 13, 14, 15, 16, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 48, 49]
+  val   (7 flights): [2, 3, 6, 17, 34, 46, 47]
+  test  (8 flights): [4, 7, 8, 11, 19, 23, 27, 42]
+  flight IDs disjoint across splits: True  (train&val=0, train&test=0, val&test=0)
+
+[3] Training logistic regression {'lr': 0.01, 'optimizer': 'sgd', 'batch_size': 64, 'max_epochs': 200, 'l2': 0.0001, 'patience': 15, 'seed': 7} ...
+  epochs run: 17, best (min val loss) epoch: 2
+  stopping reason: early stopping: val loss did not improve for 15 epochs
+
+[4] Results (threshold 0.5, GENTLE TURN = 1)
+     Split  Flights  Samples  STRAIGHT  GENTLE TURN  Accuracy  Cross-entropy  ROC-AUC  Prec STRAIGHT  Rec STRAIGHT  F1 STRAIGHT  Prec TURN  Rec TURN  F1 TURN
+  Training       35    10788      5142         5646     0.632          0.673    0.623          0.622         0.583        0.602      0.641     0.677    0.658
+Validation        7     2270      1079         1191     0.544          0.678    0.575          0.533         0.330        0.408      0.549     0.738    0.629
+      Test        8     2454      1168         1286     0.429          0.724    0.401          0.386         0.336        0.359      0.460     0.513    0.485
+  test confusion matrix (rows true, cols pred):
+[[393 775]
+ [626 660]]
+
+[5] Figures ...
+  saved fig1_trajectories.png
+  saved fig2_class_distribution.png
+  saved fig3_learning_curves.png
+  saved fig4_confusion_test.png
+  saved fig5_roc.png
+  saved fig6_feature_distributions.png
+
+[6] Learning-curve experiment (7, 14, 21, 28, 35 training flights) ...
+   7 flights: test acc 0.515
+  14 flights: test acc 0.466
+  21 flights: test acc 0.441
+  28 flights: test acc 0.455
+  35 flights: test acc 0.439
+  saved fig7_learning_curve_flights.png
+
+[7] Optional extensions ...
+  saved ext1_noise_sweep.png
+  saved ext6_confusion_abs_features.png
+  saved ext6_comparison.png
+  E3 val-tuned threshold 0.57: test acc 0.468
+  E5 feature subsets:
+             features  test_acc  test_auc  recall_straight  recall_turn
+               all 12     0.429     0.401            0.336        0.513
+               phi, r     0.236     0.410            0.000        0.451
+            phi, r, p     0.245     0.410            0.000        0.467
+position only (x,y,z)     0.441     0.384            0.035        0.810
+            vz, theta     0.587     0.533            0.492        0.673
+  E6 |phi|,|r|,|p| added: test acc 1.000, AUC 1.000
+  E6 rule |r| > 0.020: test acc 1.000
+  E1 noise sweep:
+ noise_scale                    model  test_acc  test_auc
+         0.0 linear (12 raw features)     0.429     0.401
+         0.0   12 raw + |phi|,|r|,|p|     1.000     1.000
+         1.0 linear (12 raw features)     0.407     0.392
+         1.0   12 raw + |phi|,|r|,|p|     0.988     1.000
+         2.0 linear (12 raw features)     0.403     0.387
+         2.0   12 raw + |phi|,|r|,|p|     0.971     0.997
+         4.0 linear (12 raw features)     0.406     0.388
+         4.0   12 raw + |phi|,|r|,|p|     0.889     0.954
+         8.0 linear (12 raw features)     0.420     0.383
+         8.0   12 raw + |phi|,|r|,|p|     0.713     0.782
+
+========================================================================
+Key numbers for the interpretation questions
+========================================================================
+Q1 lowest val loss at epoch 2 (val BCE 0.6784); highest val accuracy at epoch 1 (0.559)
+Q2 final-epoch train BCE 0.6701, val BCE 0.6970; train/val/test acc 0.632/0.544/0.429
+Q3 test recall STRAIGHT 0.336, GENTLE TURN 0.513
+Q4 largest |weights|: vz=+0.125, theta=+0.116, vx=+0.106, x=+0.069
+Q5 see fig6 phi-r scatter: turn samples form two lobes (phi,r>0 and phi,r<0)
+   adding |phi|,|r|,|p| lifts test acc 0.429 -> 1.000
+
+Done in 13.7 s. Outputs in /home/user/work/labs/Lab_7/outputs
