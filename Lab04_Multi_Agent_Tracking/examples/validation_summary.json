@@ -1,0 +1,59 @@
+{
+  "free_cells": 42,
+  "joint_states": 3528,
+  "initial_each_cell_probability": 0.023809523809523808,
+  "initial_each_joint_state_probability": 0.0002834467120181406,
+  "seed": 0,
+  "steps": 42,
+  "all_prefix_seconds": 1.0324762050000231,
+  "seconds_per_prefix": 0.024582766785714836,
+  "final_alignment": "swapped",
+  "max_hypothesis_deviation_from_half": 4.440892098500626e-16,
+  "final_metrics": {
+    "Filter": {
+      "error_A_B": [
+        27.77777777777778,
+        0.0
+      ],
+      "path_accuracy_A_B": [
+        0.35714285714285715,
+        0.4523809523809524
+      ],
+      "hypothesis_accuracy": 0.5,
+      "jumps_A_B": [
+        11,
+        11
+      ]
+    },
+    "Smooth": {
+      "error_A_B": [
+        27.77777777777778,
+        0.0
+      ],
+      "path_accuracy_A_B": [
+        0.40476190476190477,
+        0.5476190476190477
+      ],
+      "hypothesis_accuracy": 0.5,
+      "jumps_A_B": [
+        13,
+        13
+      ]
+    },
+    "Viterbi": {
+      "error_A_B": [
+        27.77777777777778,
+        0.0
+      ],
+      "path_accuracy_A_B": [
+        0.6904761904761905,
+        0.9285714285714286
+      ],
+      "hypothesis_accuracy": 0.9047619047619048,
+      "jumps_A_B": [
+        0,
+        0
+      ]
+    }
+  }
+}
