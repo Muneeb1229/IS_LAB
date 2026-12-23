@@ -1,0 +1,40 @@
+[
+  {
+    "axis": "baseline",
+    "method": "PF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 99.5,
+    "minimum_accuracy_pct": 99.33333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 1.0460940833343102,
+    "minimum_hub_visitors": 1
+  },
+  {
+    "axis": "baseline",
+    "method": "KF",
+    "agents": 6,
+    "size": 20,
+    "sensor": 0.2,
+    "motion": 0.1,
+    "particles": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "mean_accuracy_pct": 96.55555555555554,
+    "minimum_accuracy_pct": 93.83333333333333,
+    "all_seeds_pass_90": true,
+    "mean_filter_ms": 0.17779223999885593,
+    "minimum_hub_visitors": 1
+  }
+]
