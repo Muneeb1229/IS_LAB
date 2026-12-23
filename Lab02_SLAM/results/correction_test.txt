@@ -1,0 +1,10 @@
+motion errors OFF while mapping (mean map accuracy 99%)
+  1 cell   corrected in 165 of 200 runs
+  15 deg   corrected in 0 of 200 runs
+  2 cells  corrected in 0 of 200 runs
+  no possible pose found in 0 of 600 tests (counted as not corrected)
+motion errors 0.10 while mapping (mean map accuracy 59%)
+  1 cell   corrected in 33 of 200 runs
+  15 deg   corrected in 2 of 200 runs
+  2 cells  corrected in 0 of 200 runs
+  no possible pose found in 3 of 600 tests (counted as not corrected)
